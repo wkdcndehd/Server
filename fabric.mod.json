@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "userfinder",
+  "version": "${version}",
+  "name": "User Finder",
+  "description": "Press a key, type a nickname, and scan a server list to see where that player is.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.userfinder.UserFinderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
